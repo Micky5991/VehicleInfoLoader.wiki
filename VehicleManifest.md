@@ -40,6 +40,21 @@ public Livery Livery(int id);
 ```
 
 ## Examples
+### Get VehicleManifest about vehicle
+```CSHARP
+// Get by VehicleHash
+var manifest = VehicleInfo.Get(VehicleHash.T20);
+
+// Get by vehiclename
+var manifest = VehicleInfo.Get("t20");
+
+// Get by vehicle object from GT-MP
+var vehicle = API.createVehicle(VehicleHash.T20, player.position, player.rotation, 1, 1);
+var manifest = VehicleInfo.Get(vehicle);
+// or even simpler
+var manifest = vehicle.Manifest();
+```
+
 ### Get information about the tiremod 5
 ```CSHARP
 VehicleMod mod = VehicleInfo.Get(VehicleHash.T20).Mod(23, 5); 
