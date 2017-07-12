@@ -21,18 +21,21 @@ public bool neon;
 public VehicleDimensions dimensions;
 public string[] rewards;
 
+public bool HasMods;
+public IEnumerable<int> ModTypes;
+
 public bool HasMod(int type, int mod=0);
-public bool HasMods();
 public VehicleModType ModType(int type);
-public IEnumerable<int> ModTypes();
 public VehicleMod Mod(int type, int mod);
 public IEnumerable<int> ModIds(int type);
 public IEnumerable<VehicleMod> Mods(int type);
 
+public bool HasLiveries;
+public IEnumerable<int> LiveryIds;
+public IEnumerable<Livery> Liveries;
+public int LiveryCount;
+
 public bool HasLivery(int id);
-public bool HasLiveries();
-public IEnumerable<int> LiveryIds();
-public IEnumerable<Livery> Liveries();
 public Livery Livery(int id);
 ```
 
