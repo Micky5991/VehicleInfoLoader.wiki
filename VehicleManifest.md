@@ -1,4 +1,4 @@
-## What is the VehicleManifest?
+## What is _VehicleManifest_?
 This class contains all references to information about vehicles and serves as an automatic loader and cache for all requested manifests.
 
 **[Sourcecode](https://github.com/Micky5991/VehicleInfoLoader/blob/master/data/VehicleManifest.cs)**
