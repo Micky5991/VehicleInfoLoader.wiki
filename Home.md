@@ -17,7 +17,12 @@ In this wiki you can get all necessary information about this library and how to
 
 ## Setup
 ### Namespace references
-The easiest way to use this script is with an IDE, Visual Studio for example. But if you need the Namespaces, they  are listed on top of each class.
+The easiest way to use this script is with an IDE, Visual Studio for example. But if you need the Namespaces, they  are listed down here.
+
+```CSHARP
+using VehicleInfoLoader;
+using VehicleInfoLoader.Data;
+```
 
 ### Settings
 There are some settings available to change the behaviour of this script.
