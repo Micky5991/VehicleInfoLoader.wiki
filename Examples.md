@@ -1,4 +1,3 @@
-# Extended Examples
 Here are some examples of full scripts where the VehicleInfoLoader is utilized
 
 ### GT-MP command to create a vehicle and directly print the name into the chat.
