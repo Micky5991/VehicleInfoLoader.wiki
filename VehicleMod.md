@@ -1,6 +1,8 @@
 ## What is _VehicleMod_?
 These objects contain names and flags about a single vehiclemod.
 
+**[Sourcecode](https://github.com/Micky5991/VehicleInfoLoader/blob/master/Data/VehicleMod.cs)**
+
 ## Structure
 ```CSHARP
 public string name;
