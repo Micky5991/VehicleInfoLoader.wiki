@@ -1,7 +1,7 @@
 ## What is _VehicleDimensions_?
 This class just contains the two vectors of the minimum point and maximum point of a vehicle.
 
-**[Sourcecode](https://github.com/Micky5991/VehicleInfoLoader/blob/master/data/VehicleDimensions.cs)**
+**[Sourcecode](https://github.com/Micky5991/VehicleInfoLoader/blob/master/Data/VehicleDimensions.cs)**
 
 ## Structure
 ```CSHARP
