@@ -3,7 +3,7 @@ Here are some examples of full scripts where the VehicleInfoLoader is utilized
 ### GT-MP command to create a vehicle and directly print the name into the chat.
 Command: `/vehicle [vehicle] [color1] [color2]`
 ```CSHARP
-public class VehicleCreator {
+public class VehicleCreator : Script {
 	[Command]
 	public void vehicle(Client sender, VehicleHash vehicle, int color1, int color2) {
 		Vehicle veh = API.createVehicle(vehicle, sender.position, sender.rotation, color1, color2);
@@ -19,7 +19,7 @@ public class VehicleCreator {
 ### Command to add a mod to a vehicle and check if its available at the same time
 Command: `/modvehicle [modtype] [mod]`
 ```CSHARP
-public class VehicleModder {
+public class VehicleModder : Script {
 	[Command]
 	public void modvehicle(Client sender, int modtype, int mod) {
 		if (!sender.isInVehicle) [
