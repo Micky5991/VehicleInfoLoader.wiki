@@ -37,3 +37,7 @@ VehicleInfo.Setup(string path, bool cache);
 | path | string | `vehicleinfo/` | Relative path of the .json files from the root of the server |
 | cache | bool | `true` | Setting if after the first request of a VehicleManifest, the result should be saved into the cache or not.
 
+**Tip:** If you want to set the path of all .json-file-folder to your own resource, use this function: 
+```CSHARP
+VehicleInfo.Setup(Path.Combine(API.getResourceFolder(), @"\vehicleinfo"));
+```
