@@ -54,6 +54,15 @@ var manifest = VehicleInfo.Get(vehicle);
 // or even simpler
 var manifest = vehicle.Manifest();
 ```
+# Get your needed information asynchronous
+You can get all a vehiclemanifest asynchronously with `GetAsync()`.
+```CSHARP
+VehicleManifest manifest = await VehicleInfo.GetAsync(VehicleHash.T20);
+
+// Or with an extension
+Vehicle vehicle = API.createVehicle(VehicleHash.T20, new Vector3(10.0f, 10.0f, 10.0f), new Vector3(0,0,0), 0, 0);
+VehicleManifest manifest = await vehicle.ManifestAsync();
+```
 
 ### Get information about the tiremod 5
 ```CSHARP
