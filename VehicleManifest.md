@@ -54,7 +54,7 @@ var manifest = VehicleInfo.Get(vehicle);
 // or even simpler
 var manifest = vehicle.Manifest();
 ```
-# Get your needed information asynchronous
+#### Get your needed information asynchronously
 You can get all a vehiclemanifest asynchronously with `GetAsync()`.
 ```CSHARP
 VehicleManifest manifest = await VehicleInfo.GetAsync(VehicleHash.T20);
