@@ -19,6 +19,19 @@ public bool electric;
 public bool trailer;
 public bool neon;
 public VehicleDimensions dimensions;
+
+public Dictionary<string, int> bones;
+public float maxSpeed;
+public float maxBraking;
+public float maxTraction;
+public float maxAcceleration;
+public float _0xBFBA3BA79CFF7EBF;
+public float _0x53409B5163D5B846;
+public float _0xC6AD107DDC9054CC;
+public float _0x5AA3F878A178C4FC;
+public int maxNumberOfPassengers;
+public int maxOccupants;
+
 public string[] rewards;
 
 public bool HasMods;
@@ -37,6 +50,11 @@ public int LiveryCount;
 
 public bool HasLivery(int id);
 public Livery Livery(int id);
+
+public bool HasBone(string boneName);
+public bool HasBone(int boneIndex);
+public IEnumerable<string> GetBoneNames();
+public IEnumerable<int> GetBoneIndexes();
 ```
 
 ## Examples
