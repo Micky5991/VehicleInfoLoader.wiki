@@ -39,5 +39,5 @@ VehicleInfo.Setup(string path, bool cache);
 
 **Tip:** If you want to set the path of all .json-file-folder to your own resource, use this function: 
 ```CSHARP
-VehicleInfo.Setup(Path.Combine(API.getResourceFolder(), @"\vehicleinfo"));
+VehicleInfo.Setup(Path.Combine(API.getResourceFolder(), @"vehicleinfo\"));
 ```
