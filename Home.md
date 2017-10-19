@@ -8,9 +8,9 @@ In this wiki you can get all necessary information about this library and how to
 * [Micky5991/GT-MP-vehicleInfo](https://github.com/Micky5991/GT-MP-vehicleInfo/releases)
 
 **Steps**
-1. Download the [latest version of the VehicleInfo.dll](https://github.com/Micky5991/VehicleInfoLoader/releases/latest)
+1. Download the [latest version of the VehicleInfoLoader.dll](https://github.com/Micky5991/VehicleInfoLoader/releases/latest)
 2. Paste the dll into the root GT-MP-serverfolder
-3. Add the assembly to your meta.xml `<assembly ref="VehicleInfo.dll" />`
+3. Add the assembly to your meta.xml `<assembly ref="VehicleInfoLoader.dll" />`
 4. Get the [appropiate version of Micky5991/GT-MP-vehicleInfo](https://github.com/Micky5991/GT-MP-vehicleInfo/releases)
 5. Unpack the full zip file in the subfolder **vehicleinfo** of your serverfolder.
 6. Add a reference to that VehicleInfo.dll in your Project --> [Tutorial for VisualStudio](https://msdn.microsoft.com/en-us/library/wkze6zky.aspx)
