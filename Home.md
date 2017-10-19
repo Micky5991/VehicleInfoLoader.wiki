@@ -30,7 +30,7 @@ There are some settings available to change the behaviour of this script.
 **The settings should be applied in the constructor of the mainclass, otherwise they aren't loaded properly**
 
 ```CSHARP
-VehicleInfo.Setup(string path, bool cache);
+VehicleInfoLoader.Setup(string path, bool cache);
 ```
 | Setting | Type | Default value | Description |
 | ------- | :--: | ------------: | ----------- |
@@ -39,5 +39,5 @@ VehicleInfo.Setup(string path, bool cache);
 
 **Tip:** If you want to set the path of all .json-file-folder to your own resource, use this function: 
 ```CSHARP
-VehicleInfo.Setup(Path.Combine(API.getResourceFolder(), @"vehicleinfo\"));
+VehicleInfoLoader.Setup(Path.Combine(API.getResourceFolder(), @"vehicleinfo\"));
 ```
