@@ -61,21 +61,21 @@ public IEnumerable<int> GetBoneIndexes();
 ### Get VehicleManifest about vehicle
 ```CSHARP
 // Get by VehicleHash
-var manifest = VehicleInfo.Get(VehicleHash.T20);
+var manifest = VehicleInfoLoader.Get(VehicleHash.T20);
 
 // Get by vehiclename
-var manifest = VehicleInfo.Get("t20");
+var manifest = VehicleInfoLoader.Get("t20");
 
 // Get by vehicle object from GT-MP
 var vehicle = API.createVehicle(VehicleHash.T20, player.position, player.rotation, 1, 1);
-var manifest = VehicleInfo.Get(vehicle);
+var manifest = VehicleInfoLoader.Get(vehicle);
 // or even simpler
 var manifest = vehicle.Manifest();
 ```
 #### Get your needed information asynchronously
 You can get all a vehiclemanifest asynchronously with `GetAsync()`.
 ```CSHARP
-VehicleManifest manifest = await VehicleInfo.GetAsync(VehicleHash.T20);
+VehicleManifest manifest = await VehicleInfoLoader.GetAsync(VehicleHash.T20);
 
 // Or with an extension
 Vehicle vehicle = API.createVehicle(VehicleHash.T20, new Vector3(10.0f, 10.0f, 10.0f), new Vector3(0,0,0), 0, 0);
@@ -84,12 +84,12 @@ VehicleManifest manifest = await vehicle.ManifestAsync();
 
 ### Get information about the tiremod 5
 ```CSHARP
-VehicleMod mod = VehicleInfo.Get(VehicleHash.T20).Mod(23, 5); 
+VehicleMod mod = VehicleInfoLoader.Get(VehicleHash.T20).Mod(23, 5); 
 // OR
-VehicleMod mod = VehicleInfo.Get(VehicleHash.T20).ModType(23).Mod(5); 
+VehicleMod mod = VehicleInfoLoader.Get(VehicleHash.T20).ModType(23).Mod(5); 
 ```
 
 ### Get all available mods by type
 ```CSHARP
-IEnumerable<VehicleMod> mods = VehicleInfo.Get(VehicleHash.T20).Mods(23);
+IEnumerable<VehicleMod> mods = VehicleInfoLoader.Get(VehicleHash.T20).Mods(23);
 ```
