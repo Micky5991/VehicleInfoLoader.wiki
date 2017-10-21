@@ -7,6 +7,7 @@ This contains the amount of mods available in this type and a method to receive 
 ```CSHARP
 public int amount;
 
+public Dictionary<int, VehicleMod> Mods();
 public VehicleMod Mod(int mod);
 public bool HasMod(int mod);
 ```
