@@ -22,7 +22,7 @@ Command: `/modvehicle [modtype] [mod]`
 public class VehicleModder : Script {
 	[Command]
 	public void modvehicle(Client sender, int modtype, int mod) {
-		if (!sender.isInVehicle) [
+		if (!sender.isInVehicle) {
 			sender.sendChatMessage("~r~You have to be in the vehicle you want to mod!");
 			return;
 		}
